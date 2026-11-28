@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T05:40:28.067774+05:30",
+  "generated_at": "2026-11-29T04:03:11.943109+05:30",
   "manually_reviewed": false,
   "review_deadline": "Edit this file before 8:00 AM IST if you want to change the top 5",
   "_manual_brief_template": {
@@ -24,110 +24,110 @@
   "top_5": [
     {
       "rank": 1,
-      "title": "Masters’ Union hit by widespread job cuts, employees say",
-      "source": "YourStory",
-      "url": "https://yourstory.com/2026/11/masters-union-hit-widespread-job-cuts-employees-say",
-      "summary": "Masters’ Union layoffs are estimated to have affected over 350 employees, disproportionately impacting sales staff and including recent hires, accordi"
-    },
-    {
-      "rank": 2,
-      "title": "RBI Clubs 25 Card Payment Circulars Into A Single Framework",
-      "source": "Inc42",
-      "url": "https://inc42.com/buzz/rbi-clubs-25-card-payment-circulars-into-a-single-framework/",
-      "summary": "The Reserve Bank of India (RBI) has clubbed 25 existing circulars, governing debit, credit and prepaid card transactions, under a&#8230;"
-    },
-    {
-      "rank": 3,
-      "title": "Rapido’s Ownly To Charge Customers For Deliveries Soon",
-      "source": "Inc42",
-      "url": "https://inc42.com/buzz/rapidos-ownly-to-charge-customers-for-deliveries-soon/",
-      "summary": "Rapido’s food delivery platform Ownly is set to introduce distance-based delivery charges for customers in Bengaluru from November 30, marking&#8230;"
-    },
-    {
-      "rank": 4,
-      "title": "India’s GPU market is oversold and underused. A shadow market lives in the gap",
-      "source": "The Ken",
-      "url": "https://the-ken.com/story/indias-gpu-market-is-oversold-and-underused-a-shadow-market-lives-in-the-gap/",
-      "summary": "The post India’s GPU market is oversold and underused. A shadow market lives in the gap appeared first on The Ken.\n"
-    },
-    {
-      "rank": 5,
-      "title": "OpenAI Starts Testing Combined Chat and Work Experience in ChatGPT",
-      "source": "Gadgets 360",
-      "url": "https://www.gadgets360.com/ai/news/openai-chatgpt-chat-work-modes-merging-testing-12385478",
-      "summary": "A small number of Pro subscribers are now getting an early look at a merged Chat and Work experience inside ChatGPT. Product lead Thibault confirmed t"
-    }
-  ],
-  "remaining_candidates": [
-    {
-      "rank": 6,
-      "title": "Meet the women creators who are making finance, science and farming easier for millions to follow",
-      "source": "YourStory",
-      "url": "https://yourstory.com/2026/11/women-creators-making-finance-science-farming-easier",
-      "summary": "From index funds to research papers to terrace gardens, 11 women creators explain finance, science and farming to millions on YouTube and Instagram."
-    },
-    {
-      "rank": 7,
-      "title": "Hala Mobility combines EV rentals, delivery jobs, and financial services for gig workers",
-      "source": "YourStory",
-      "url": "https://yourstory.com/2026/11/hala-mobility-ev-rentals-jobs-finance-gig-riders",
-      "summary": "Hala Mobility gives delivery riders EV rentals, delivery jobs, early-salary financing and accident insurance, says founder Srikanth Reddy Kalakonda."
-    },
-    {
-      "rank": 8,
-      "title": "CERT-In Flags Five Cybersecurity Vulnerabilities In WhatsApp, Warns Of Data Exposure",
-      "source": "Inc42",
-      "url": "https://inc42.com/buzz/cert-in-flags-five-cybersecurity-vulnerabilities-in-whatsapp-warns-of-data-exposure/",
-      "summary": "India&#8217;s nodal cybersecurity agency  CERT-In has flagged five vulnerabilities in Meta&#8217;s messenger platform WhatsApp which can be exploited "
-    },
-    {
-      "rank": 9,
-      "title": "iPhone 20 Pro Could Get Limited-Edition Ceramic Model, Leak Suggests",
-      "source": "Gadgets 360",
-      "url": "https://www.gadgets360.com/mobiles/news/apple-iphone-20-pro-ceramic-edition-for-20th-anniversary-leak-12385346",
-      "summary": "Apple is reportedly exploring ceramic components for a special version of its 20th-anniversary iPhone, with production said to be limited. The claim c"
-    },
-    {
-      "rank": 10,
-      "title": "OnePlus Pad Go 2r India Launch Date Tipped Nearly a Year After OnePlus Pad Go 2 Debut",
-      "source": "Gadgets 360",
-      "url": "https://www.gadgets360.com/tablets/news/oneplus-pad-go-2r-india-launch-date-leak-12385289",
-      "summary": "OnePlus is reportedly working on OnePlus Pad Go 2r for the Indian market. The launch timeline has now surfaced online, suggesting that the device coul"
-    },
-    {
-      "rank": 11,
-      "title": "Jio launches and takes down astrology platform within a day",
-      "source": "MediaNama",
-      "url": "https://www.medianama.com/2026/11/223-jio-takes-down-ai-astrology-platform/",
-      "summary": "Amidst AstroTalk becoming unavailable on Apple's app store, Jio launched an AI-powered astrology platform on Nov 26 and took it down after a few hours"
-    },
-    {
-      "rank": 12,
-      "title": "Meta to sell international travel data eSIMs inside WhatsApp",
-      "source": "MediaNama",
-      "url": "https://www.medianama.com/2026/11/223-meta-sell-travel-esims-via-whatsapp/",
-      "summary": "WhatsApp could let travellers purchase international data eSIMs directly through its app. India's SIM-binding rules could complicate connectivity abro"
-    },
-    {
-      "rank": 13,
-      "title": "The Government is planning a common AI platform to automate citizen services",
-      "source": "MediaNama",
-      "url": "https://www.medianama.com/2026/11/223-government-ai-platform-automate-services/",
-      "summary": "DIC seeks an AI-enabled platform to manage citizen interactions, automate workflows and track grievances across government clients, leaving data reten"
-    },
-    {
-      "rank": 14,
       "title": "From Alibaba to BharatGen, 10 Small Language Models That Rivalled LLMs in 2026",
       "source": "Analytics India Mag",
       "url": "https://analyticsindiamag.com/ai-features/from-alibaba-to-bharatgen-10-small-language-models-that-rivalled-llms-in-2026",
       "summary": "From Google DeepMind's Gemma 4 E2B and E4B to BharatGen Param 2, 10 small language models released in 2026 that are primed to become enterprise workho"
     },
     {
-      "rank": 15,
+      "rank": 2,
       "title": "Anthropic Ditches Python for Rust in Messages API, Cuts CPU Usage by 70% and Memory by Over 80%",
       "source": "Analytics India Mag",
       "url": "https://analyticsindiamag.com/ai-news/anthropic-ditches-python-for-rust-in-messages-api-cuts-cpu-usage-by-70-and-memory-by-over-80",
       "summary": "Anthropic said Python introduced computational overhead at each stage through object creation, memory management and the transfer of work between task"
+    },
+    {
+      "rank": 3,
+      "title": "Warning Labels To Put D2C Food Brands’ ‘Healthier’ Pitch To The Test",
+      "source": "Inc42",
+      "url": "https://inc42.com/buzz/warning-labels-to-put-d2c-food-brands-healthier-pitch-to-the-test/",
+      "summary": "A packet of millet chips marketed as guilt-free could carry a warning for high salt. A snack claiming “no added&#8230;"
+    },
+    {
+      "rank": 4,
+      "title": "Jio launches and takes down astrology platform within a day",
+      "source": "MediaNama",
+      "url": "https://www.medianama.com/2026/11/223-jio-takes-down-ai-astrology-platform/",
+      "summary": "Amidst AstroTalk becoming unavailable on Apple's app store, Jio launched an AI-powered astrology platform on Nov 26 and took it down after a few hours"
+    },
+    {
+      "rank": 5,
+      "title": "Meta to sell international travel data eSIMs inside WhatsApp",
+      "source": "MediaNama",
+      "url": "https://www.medianama.com/2026/11/223-meta-sell-travel-esims-via-whatsapp/",
+      "summary": "WhatsApp could let travellers purchase international data eSIMs directly through its app. India's SIM-binding rules could complicate connectivity abro"
+    }
+  ],
+  "remaining_candidates": [
+    {
+      "rank": 6,
+      "title": "Tesco appoints Andy Henley as CEO of Tesco Business Solutions, succeeding Sumit Mitra",
+      "source": "YourStory",
+      "url": "https://yourstory.com/2026/11/andy-henley-ceo-tesco-business-solutions-succeeding-sumit-mitra",
+      "summary": "Sumit Mitra is stepping down after nine years with the company to pursue a new opportunity.\n\n"
+    },
+    {
+      "rank": 7,
+      "title": "The no-buy challenge: How to stop unnecessary spending",
+      "source": "YourStory",
+      "url": "https://yourstory.com/2026/11/how-to-stop-unnecessary-spending",
+      "summary": "Learn how to try a no-buy challenge, identify spending triggers and build healthier money habits without feeling deprived."
+    },
+    {
+      "rank": 8,
+      "title": "How Bengaluru’s cosmopolitan nature connects art markets across regions, themes and genres",
+      "source": "YourStory",
+      "url": "https://yourstory.com/2026/11/bengaluru-art-exhibition-creativity-photography",
+      "summary": "In this photo essay, we feature more highlights from the Namma Art Bengaluru festival, as well as curator insights."
+    },
+    {
+      "rank": 9,
+      "title": "PB Fintech Leads Weekly New-Age Tech Stock Gains, Nazara Falls The Most",
+      "source": "Inc42",
+      "url": "https://inc42.com/buzz/pb-fintech-leads-weekly-new-age-tech-stock-gains-nazara-falls-the-most/",
+      "summary": "New-age tech stocks ended November’s final trading week on a mixed note, with PB Fintech leading the gainers. While 33&#8230;"
+    },
+    {
+      "rank": 10,
+      "title": "Last Rites, Booked in Advance: India’s New Funeral Business",
+      "source": "Inc42",
+      "url": "https://inc42.com/buzz/last-rites-booked-in-advance-indias-new-funeral-business/",
+      "summary": "“No time for relationships, no company for parents. After hospitals, even ‘final farewells’ have now become a business,” an X&#8230;"
+    },
+    {
+      "rank": 11,
+      "title": "GTA 6 Cheat Codes for PS5 and Xbox Series X/S: All Working Cheats, How to Unlock and Use Them",
+      "source": "Gadgets 360",
+      "url": "https://www.gadgets360.com/games/features/gta-6-cheat-codes-for-ps5-and-xbox-series-x-s-all-working-cheats-how-to-unlock-and-use-them-12381206",
+      "summary": "GTA 6 lets players activate cheat codes. However, some of the cheat codes can only be activated after the completion of the main story. Activating a c"
+    },
+    {
+      "rank": 12,
+      "title": "How to Remove Unwanted Preinstalled Apps From an Android Phone Safely",
+      "source": "Gadgets 360",
+      "url": "https://www.gadgets360.com/how-to/features/how-to-remove-uninstall-preinstall-third-party-apps-from-android-smartphone-12375558",
+      "summary": "With smartphone prices rising, manufacturers have started adding more third-party apps as a means to offset hardware costs. If you have just purchased"
+    },
+    {
+      "rank": 13,
+      "title": "Netflix vs Prime Video vs JioHotstar: Plans, Device Limits, Downloads and Screens Compared",
+      "source": "Gadgets 360",
+      "url": "https://www.gadgets360.com/apps/features/netflix-vs-prime-video-vs-jiohotstar-plans-device-limits-downloads-screens-compared-12375945",
+      "summary": "Netflix, Amazon Prime Video and JioHotstar offer several subscription plans in India, but their prices aren't the only thing to consider. The services"
+    },
+    {
+      "rank": 14,
+      "title": "MediaNama This Week: Top 10 Stories (21 November – 27 November 2026)",
+      "source": "MediaNama",
+      "url": "https://www.medianama.com/2026/11/223-medianama-this-week-top-10-stories-21-november-27-november-2026/",
+      "summary": "The ten most-read MediaNama stories this week. The full curated edition lands in newsletter inboxes on Monday morning. YouTube removed&#8230;\nThe post"
+    },
+    {
+      "rank": 15,
+      "title": "How Adi Vaani's AI Tribal Language Platform is Preserving Bharat's Indigenous Voices",
+      "source": "Analytics India Mag",
+      "url": "https://analyticsindiamag.com/ai-features/adivaani-builds-ai-for-tribal-languages-from-community-written-data",
+      "summary": "Started last year, the Adi Vaani project's AI-powered translation platform serves tribal languages that are often overlooked."
     }
   ]
 }
