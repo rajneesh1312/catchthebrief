@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:25:39.266493+05:30",
+  "generated_at": "2026-12-21T01:44:20.405993+05:30",
   "manually_reviewed": false,
   "review_deadline": "Edit this file before 8:00 AM IST if you want to change the top 5",
   "_manual_brief_template": {
@@ -24,106 +24,92 @@
   "top_5": [
     {
       "rank": 1,
-      "title": "OYO parent Oravel Stays' shares jump over 13% in market debut; market valuation at Rs 25,994 Cr",
-      "source": "YourStory",
-      "url": "https://yourstory.com/2026/12/oyo-parent-oravel-stays-shares-jump-over-13-in-market-debut-market-valuation-at-rs-25994-cr",
-      "summary": "Shares of the firm ended at Rs 14.68 on the NSE, registering a jump of 12.92%. The company's market valuation stood at Rs 25,994.43 crore."
-    },
-    {
-      "rank": 2,
-      "title": "Swiggy’s Year Of Fighting On Two Fronts",
-      "source": "Inc42",
-      "url": "https://inc42.com/features/inside-swiggys-year-of-fighting-on-two-fronts/",
-      "summary": "Swiggy entered 2026 with two businesses pulling in different directions. Its food-delivery operation was beginning to demonstrate that growth and&#823"
-    },
-    {
-      "rank": 3,
-      "title": "NCPCR Proposes Age-Based Restrictions On Social Media, Gaming Platforms",
-      "source": "Inc42",
-      "url": "https://inc42.com/buzz/ncpcr-proposes-age-based-restrictions-on-social-media-gaming-platforms/",
-      "summary": "The National Commission for Protection of Child Rights (NCPCR) has proposed a set of guidelines to regulate children&#8217;s access to&#8230;"
-    },
-    {
-      "rank": 4,
-      "title": "OpenAI’s GPT-Live-1.2 Lets ChatGPT See, Listen, and Talk in Real-Time",
-      "source": "Analytics India Mag",
-      "url": "https://analyticsindiamag.com/ai-news/openai-launches-gpt-live-12-a-model-that-can-see-listen-and-respond-simultaneously",
-      "summary": "OpenAI's new model introduces native full-duplex video capabilities, extending the audio architecture of its predecessor, GPT-Live-1, to visual inputs"
-    },
-    {
-      "rank": 5,
-      "title": "Can This Indian AI Startup Help End 6 Infectious Diseases?",
-      "source": "Analytics India Mag",
-      "url": "https://analyticsindiamag.com/ai-startups/can-this-indian-ai-startup-help-end-six-infectious-diseases",
-      "summary": "Froncort AI is using geospatial AI to help ASHA workers decide where to screen patients for TB, whom to approach, and where to send samples."
-    }
-  ],
-  "remaining_candidates": [
-    {
-      "rank": 6,
-      "title": "(Weekly funding roundup Dec 12-18) VC inflow maintains steady momentum",
-      "source": "YourStory",
-      "url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-12-18-vc-inflow-maintains-momentum",
-      "summary": "The third week of December saw a total fundraise of $368 million from 30 deals, with investor bets across consumer brands, healthtech, defencetech, sp"
-    },
-    {
-      "rank": 7,
-      "title": "6 Free Indian websites to learn new skills online",
-      "source": "YourStory",
-      "url": "https://yourstory.com/2026/12/6-free-indian-websites-to-learn-new-skills-online",
-      "summary": "Discover 6 free websites offering courses, tutorials and learning resources to help you develop new skills and expand your knowledge every day."
-    },
-    {
-      "rank": 8,
-      "title": "New-Age Tech Stocks Add $3.2 Bn In M-Cap This Week, Ather And Honasa Hit Fresh Highs",
-      "source": "Inc42",
-      "url": "https://inc42.com/buzz/new-age-tech-stocks-add-3-2-bn-in-m-cap-this-week-ather-and-honasa-hit-fresh-highs/",
-      "summary": "The startup IPO momentum picked up steam towards the fag end of 2026, with the world’s third largest startup ecosystem&#8230;"
-    },
-    {
-      "rank": 9,
-      "title": "How to Send and Receive Cryptocurrency Safely Using a Crypto Wallet",
-      "source": "Gadgets 360",
-      "url": "https://www.gadgets360.com/cryptocurrency/features/how-to-send-and-receive-cryptocurrency-securely-crypto-wallet-crypto-security-crypto-transactions-fees-12467839",
-      "summary": "Sending and receiving cryptocurrencies through digital wallets requires careful verification of wallet addresses, blockchain networks, and transaction"
-    },
-    {
-      "rank": 10,
-      "title": "Best Laptops in 2026: Apple MacBook Air M5, Samsung Galaxy Book 6 Pro and More",
-      "source": "Gadgets 360",
-      "url": "https://www.gadgets360.com/laptops/features/best-laptops-launched-in-2026-apple-macbook-air-samsung-galaxy-book-6-pro-dell-xps-13-price-specifications-12467727",
-      "summary": "Leading brands have launched several laptops in India. Apple's latest M5-powered MacBook Air to Samsung's Galaxy Book 6 Pro, this year's lineup brings"
-    },
-    {
-      "rank": 11,
-      "title": "Year-End Special 2026: The 5 Best Camera Phones I Reviewed This Year",
-      "source": "Gadgets 360",
-      "url": "https://www.gadgets360.com/mobiles/features/year-end-special-2026-the-5-best-camera-phones-i-reviewed-this-year-12469259",
-      "summary": "2026 has been an interesting year for smartphones. While we have seen some impressive advancements in mobile photography, buying a good camera phone h"
-    },
-    {
-      "rank": 12,
       "title": "India’s draft guidelines for children on social media and gaming platforms: The lowdown",
       "source": "MediaNama",
       "url": "https://www.medianama.com/2026/12/223-ncpcr-social-media-guidelines-children/",
       "summary": "NCPCR has proposed default child-safety protections for social media and gaming platforms, with different restrictions for users below 13, aged 13–15 "
     },
     {
+      "rank": 2,
+      "title": "DPIIT updates loan guarantee scheme for startups, keeps Rs 20 crore cap",
+      "source": "YourStory",
+      "url": "https://yourstory.com/2026/12/dpiit-updates-loan-guarantee-scheme-for-startups-keeps-rs-20-crore-cap",
+      "summary": "DPIIT has revised its startup credit guarantee scheme, retaining coverage of up to Rs 20 crore per borrower to make debt funding more accessible."
+    },
+    {
+      "rank": 3,
+      "title": "India Promised a Dozen Foundation Models in 2026 and Only One Reached Real Scale",
+      "source": "Analytics India Mag",
+      "url": "https://analyticsindiamag.com/ai-features/indian-llms-2026-scorecard-what-shipped-and-what-stalled",
+      "summary": "Sarvam, BharatGen, Soket, Gnani, CoRover, Tech Mahindra, Fractal and Krutrim rated on what they launched in 2026 and who actually uses their models."
+    },
+    {
+      "rank": 4,
+      "title": "Rockets, Drones, And AI: Inside India’s 2026 Unicorn Class",
+      "source": "Inc42",
+      "url": "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class/",
+      "summary": "India’s unicorn class of 2026 could build you an app, handle your payments, deliver your order, and even put a&#8230;"
+    },
+    {
+      "rank": 5,
+      "title": "Why Atomberg Needs More Than Fans After Dream Debut",
+      "source": "Inc42",
+      "url": "https://inc42.com/features/why-atomberg-needs-more-than-fans-after-dream-debut/",
+      "summary": "Winning the first battle does not necessarily mean winning the war. For Atomberg Technologies, which made a stellar debut on&#8230;"
+    }
+  ],
+  "remaining_candidates": [
+    {
+      "rank": 6,
+      "title": "10 Big developments in India's deep-tech and defence sectors",
+      "source": "YourStory",
+      "url": "https://yourstory.com/2026/12/10-big-developments-in-indias-deep-tech-and-defence-sectors",
+      "summary": "From a 51 kW laser weapon and autonomous drone interceptors to indigenous chips and satellite navigation, here are 10 key Indian tech developments you"
+    },
+    {
+      "rank": 7,
+      "title": "Andhra Pradesh to build India's largest electronics components plant",
+      "source": "YourStory",
+      "url": "https://yourstory.com/2026/12/andhra-pradesh-to-build-indias-largest-electronics-components-plant",
+      "summary": "Andhra Pradesh’s Rs 1,076 crore PCB facility at Naidupeta is set to create 1,100 jobs, with commercial production expected to begin in April 2027."
+    },
+    {
+      "rank": 8,
+      "title": "AI Will Bring Another Golden Age Of Entrepreneurship For India: Kanwal Rekhi",
+      "source": "Inc42",
+      "url": "https://inc42.com/buzz/with-ai-i-see-a-golden-age-of-entrepreneurship-for-india-kanwal-rekhi/",
+      "summary": "When IBM introduced PCs to businesses in 1982, Kanwal Rekhi saw an opportunity few at the time considered worth pursuing:&#8230;"
+    },
+    {
+      "rank": 9,
+      "title": "Best Battery Life Smartphones of 2026: OnePlus Nord 6, Realme 16x 5G, iQOO 15R and More",
+      "source": "Gadgets 360",
+      "url": "https://www.gadgets360.com/mobiles/features/best-battery-life-smartphones-of-2026-oneplus-nord-6-iqoo-15r-realme-16x-5g-12480160",
+      "summary": "Smartphone makers launched various models with large batteries in 2026, with some phones featuring up to a 10,001 mAh battery. The Realme 16x 5G was t"
+    },
+    {
+      "rank": 10,
+      "title": "Best Foldable Smartphones of 2026: Samsung Galaxy Z Fold 8, iPhone Duo, and More",
+      "source": "Gadgets 360",
+      "url": "https://www.gadgets360.com/mobiles/features/best-foldable-smartphones-of-2026-samsung-galaxy-z-fold-8-iphone-duo-pixel-11-pro-fold-12478623",
+      "summary": "The foldables market in India saw many launches this year. From Samsung's Galaxy Z Fold 8 and iPhone Duo to the Google Pixel 11 Pro Fold, here are som"
+    },
+    {
+      "rank": 11,
+      "title": "WhatsApp's Biggest Features of 2026: Scheduled Messages, Guest Calls, AI Tools and More",
+      "source": "Gadgets 360",
+      "url": "https://www.gadgets360.com/apps/features/biggest-whatsapp-features-introduced-in-2026-12474327",
+      "summary": "WhatsApp introduced several changes in 2026, covering everything from everyday messaging to calls, privacy and AI. Users got the option to schedule me"
+    },
+    {
+      "rank": 12,
+      "title": "The Top 10 Biggest Tech Acquisitions of 2026 Explained",
+      "source": "Analytics India Mag",
+      "url": "https://analyticsindiamag.com/global-tech/the-top-10-biggest-tech-acquisitions-of-2026-explained",
+      "summary": "From AI coding and model development to cybersecurity and data centres, 2026 saw companies spending billions to secure their next competitive advantag"
+    },
+    {
       "rank": 13,
-      "title": "MediaNama This Week: Top 10 Stories (12 December – 18 December 2026)",
-      "source": "MediaNama",
-      "url": "https://www.medianama.com/2026/12/223-medianama-this-week-top-10-stories-12-december-18-december-2026/",
-      "summary": "The ten most-read MediaNama stories this week. The full curated edition lands in newsletter inboxes on Monday morning. Flipkart considers&#8230;\nThe p"
-    },
-    {
-      "rank": 14,
-      "title": "Delhi HC asks OGAI to produce Teen Patti technical evaluation report in sealed envelope",
-      "source": "MediaNama",
-      "url": "https://www.medianama.com/2026/12/223-delhi-hc-ogai-teen-patti-evaluation-report/",
-      "summary": "Does buying virtual chips make Teen Patti a real-money game? The Delhi High Court has asked OGAI to submit the technical report behind its decision to"
-    },
-    {
-      "rank": 15,
       "title": "Anthropic Wants to Stop Claude From Building Better AI Models",
       "source": "Analytics India Mag",
       "url": "https://analyticsindiamag.com/ai-news/anthropic-wants-to-stop-claude-from-building-better-ai-models",
