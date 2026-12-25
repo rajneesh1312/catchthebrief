@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:53:46.104229+05:30",
+  "generated_at": "2026-12-26T02:58:04.959945+05:30",
   "manually_reviewed": false,
   "review_deadline": "Edit this file before 8:00 AM IST if you want to change the top 5",
   "_manual_brief_template": {
@@ -24,110 +24,110 @@
   "top_5": [
     {
       "rank": 1,
-      "title": "MeitY Proposes Rules For AI Agents Making Payments, Sharing Data",
-      "source": "Inc42",
-      "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/",
-      "summary": "The Ministry of Electronics and Information Technology (MeitY) has flagged potential liability gaps around AI agents that can initiate payments,&#8230"
+      "title": "PhonePe's financials: what the numbers show beyond UPI scale",
+      "source": "YourStory",
+      "url": "https://yourstory.com/2026/12/phonepe-first-profit-merchant-payments-lending",
+      "summary": "PhonePe posts its first net profit of Rs 201.2 crore in H1 FY27 as merchant payments and lending grow ahead of its planned IPO."
     },
     {
       "rank": 2,
-      "title": "Govt Warns iPhone Users: Utility Apps on App Store Hide Loans, Gaming",
-      "source": "Gadgets 360",
-      "url": "https://www.gadgets360.com/internet/news/i4c-warns-iphone-users-dual-identity-app-store-safety-tips-12508973",
-      "summary": "The Indian Cyber Crime Coordination Centre (I4C) has warned iPhone users about a new scam involving misleading applications on Apple's App Store. In a"
+      "title": "Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026",
+      "source": "Inc42",
+      "url": "https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%e2%82%b932860-cr-in-2026/",
+      "summary": "India’s startup IPO market produced some striking contrasts in 2026. ESDS Software Solution and Tonbo Imaging listed at substantial premiums,&#8230;"
     },
     {
       "rank": 3,
-      "title": "New GST bill shifts tax liability to e-commerce platforms for notified services",
-      "source": "MediaNama",
-      "url": "https://www.medianama.com/2026/12/223-gst-bill-tax-liability-ecommerce-notified-services/",
-      "summary": "Under the new GST Bill, e-commerce operators must pay GST on notified intra-State services supplied through their platforms, where the platform connec"
+      "title": "No SMS for Transactions Up to Rs. 500? HDFC, SBI, ICICI Users Should Update Email",
+      "source": "Gadgets 360",
+      "url": "https://www.gadgets360.com/internet/news/no-sms-for-transactions-up-to-rs-500-hdfc-sbi-icici-users-should-update-email-12508711",
+      "summary": "Banks in India are set to revise their SMS notification policies for electronic banking transactions starting next month. The changes are part of the "
     },
     {
       "rank": 4,
-      "title": "What India Actually Shipped in 2026: 13 Semiconductor Milestones",
-      "source": "Analytics India Mag",
-      "url": "https://analyticsindiamag.com/deep-tech/what-india-actually-shipped-in-2026-13-semiconductor-milestones",
-      "summary": "Five facilities began commercial production as Indian-designed chips reached working silicon, customer pilots, and overseas markets."
-    },
-    {
-      "rank": 5,
-      "title": "Beyond Drones And Warehouses: Where India’s Physical AI Opportunity Lies",
-      "source": "Inc42",
-      "url": "https://inc42.com/features/beyond-drones-and-warehouses-where-indias-physical-ai-opportunity-lies/",
-      "summary": "India’s physical AI opportunity could reach $8.8 Bn by 2030, but startup funding remains concentrated in drones and warehouse robotics.&#8230;"
-    }
-  ],
-  "remaining_candidates": [
-    {
-      "rank": 6,
-      "title": "From Dharavi to COP31: Bringing local climate realities to the global conversation",
-      "source": "YourStory",
-      "url": "https://yourstory.com/2026/12/from-dharavi-to-cop31-bringing-local-climate-realities-to-the-global-conversation",
-      "summary": "Mumbai-based college student Vani Adani mapped surface heat across Dharavi and logged air quality at five sites, then presented the findings at the Ch"
-    },
-    {
-      "rank": 7,
-      "title": "India’s EV companies are exploring revenue streams beyond vehicle sales",
-      "source": "YourStory",
-      "url": "https://yourstory.com/2026/12/indias-ev-companies-are-exploring-revenue-streams-beyond-vehicle-sales",
-      "summary": "From software subscriptions and battery financing to charging and maintenance, EV makers are trying various ways to monetise their growing customer ba"
-    },
-    {
-      "rank": 8,
-      "title": "From pet sherwanis to premium cat food: India's pet shopping trends in 2026",
-      "source": "YourStory",
-      "url": "https://yourstory.com/2026/12/from-pet-sherwanis-to-premium-cat-food-indias-pet-shopping-trends-in-2026",
-      "summary": "Supertails’ 2026 report reveals how India’s pet parents are spending, from premium cat food and festive outfits to luxury litter boxes. Let’s take a l"
-    },
-    {
-      "rank": 9,
-      "title": "Will Instant Househelp Get Its House In Order In 2027?",
-      "source": "Inc42",
-      "url": "https://inc42.com/features/indias-10-min-househelp-race-the-profitability-test-for-2027/",
-      "summary": "India’s app-driven instant home-services market has spent 2026 establishing something that the broader home services industry has struggled to achieve"
-    },
-    {
-      "rank": 10,
-      "title": "Who will hire the Class of 2027?",
-      "source": "The Ken",
-      "url": "https://the-ken.com/story/who-will-hire-the-class-of-2027/",
-      "summary": "The post Who will hire the Class of 2027? appeared first on The Ken.\n"
-    },
-    {
-      "rank": 11,
-      "title": "What Are Stablecoins? How USDT, USDC, and Dollar-Pegged Cryptocurrencies Work",
-      "source": "Gadgets 360",
-      "url": "https://www.gadgets360.com/cryptocurrency/features/what-are-stablecoins-usdt-usdc-dollar-pegged-cryptocurrencies-process-crypto-explainers-tether-usd-coin-12472992",
-      "summary": "Stablecoins are digital assets designed to maintain a consistent value by tracking fiat currencies, commodities, or other assets. This guide explains "
-    },
-    {
-      "rank": 12,
-      "title": "Binance Places Eight Altcoins Under Monitoring Tag, Raising Delisting Risks",
-      "source": "Gadgets 360",
-      "url": "https://www.gadgets360.com/cryptocurrency/news/binance-places-eight-altcoins-under-monitoring-tag-raising-delisting-risks-crypto-tokens-bnb-chain-blockchain-news-12508735",
-      "summary": "Binance has added eight cryptocurrencies to its Monitoring Tag list after reviewing their compliance with the exchange's listing standards. The design"
-    },
-    {
-      "rank": 13,
       "title": "MeitY’s online harms paper wants platforms to settle complaints first, then states, then Centre",
       "source": "MediaNama",
       "url": "https://www.medianama.com/2026/12/223-meity-platforms-online-harms-complaints-first/",
       "summary": "Speaking about the new grievance system which requires the platforms to settle the 'online harms' complaints first before it gets to the govt, Vaishna"
     },
     {
-      "rank": 14,
+      "rank": 5,
+      "title": "Skyroot Expands Into Andhra with New ₹400 Cr Rocket Manufacturing Campus in Tirupati",
+      "source": "Analytics India Mag",
+      "url": "https://analyticsindiamag.com/ai-news/skyroot-expands-into-andhra-with-new-400-cr-rocket-manufacturing-campus-in-tirupati",
+      "summary": "The 294.67-acre Xpanse facility will house rocket manufacturing, assembly, and testing infrastructure, while supporting Skyroot's reusable launch vehi"
+    }
+  ],
+  "remaining_candidates": [
+    {
+      "rank": 6,
+      "title": "Flights, payments, emails: How tech outages brought 2026 to a standstill, again and again",
+      "source": "YourStory",
+      "url": "https://yourstory.com/2026/12/flights-payments-emails-how-tech-outages-brought-2026-standstill-again-again",
+      "summary": "A string of outages at global technology firms and Indian lenders disrupted travel, payments and work for thousands of people across the country in 20"
+    },
+    {
+      "rank": 7,
+      "title": "Taking Indian businesses global: From manufacturing strength to globally-recognised brands",
+      "source": "YourStory",
+      "url": "https://yourstory.com/2026/12/taking-indian-businesses-global-manufacturing-strength-globally-recognised-brands",
+      "summary": "India’s next phase of export growth must go beyond manufacturing and sourcing to building globally recognised consumer brands. Ecommerce, policy suppo"
+    },
+    {
+      "rank": 8,
+      "title": "Mainrōse Gets Unilever Ventures’ Backing To Take Its Fragrance Bet Beyond Mists",
+      "source": "Inc42",
+      "url": "https://inc42.com/buzz/mainrose-gets-unilever-ventures-backing-to-take-its-fragrance-bet-beyond-mists/",
+      "summary": "A favourite fragrance need not stop at perfume. It can extend to the body wash or lotion a consumer reaches&#8230;"
+    },
+    {
+      "rank": 9,
+      "title": "Rajasthan Takes 100+ Govt Websites Offline After Suspected Ransomware Threat",
+      "source": "Inc42",
+      "url": "https://inc42.com/buzz/rajasthan-takes-100-govt-websites-offline-after-suspected-ransomware-threat/",
+      "summary": "The Rajasthan government took more than 100 websites belonging to its departments, boards, and corporations offline yesterday after detecting early&#8"
+    },
+    {
+      "rank": 10,
+      "title": "What Are Stablecoins? How USDT, USDC, and Dollar-Pegged Cryptocurrencies Work",
+      "source": "Gadgets 360",
+      "url": "https://www.gadgets360.com/cryptocurrency/features/what-are-stablecoins-usdt-usdc-dollar-pegged-cryptocurrencies-process-crypto-explainers-tether-usd-coin-12472992",
+      "summary": "Stablecoins are digital assets designed to maintain a consistent value by tracking fiat currencies, commodities, or other assets. This guide explains "
+    },
+    {
+      "rank": 11,
+      "title": "Best Value-for-Money Smartphones of 2026",
+      "source": "Gadgets 360",
+      "url": "https://www.gadgets360.com/mobiles/features/best-value-for-money-smartphones-2026-12499896",
+      "summary": "Despite the ongoing memory crisis which is driving smartphone prices higher with every passing month, we saw a ton of devices being launched by manufa"
+    },
+    {
+      "rank": 12,
       "title": "Off the record: How sexually explicit AI deepfakes of Indian celebrities are being sold on Telegram",
       "source": "MediaNama",
       "url": "https://www.medianama.com/2026/12/223-sexually-explicit-ai-deepfakes-indian-celebrities-sold-telegram/",
       "summary": "MediaNama examines the sale of non-consensual AI deepfakes on Telegram, the payment infrastructure facilitating it and the challenges facing law enfor"
     },
     {
-      "rank": 15,
-      "title": "Cloudflare's Project Galileo Blocked 38.5 Bn Malicious Requests This Year",
+      "rank": 13,
+      "title": "New GST bill shifts tax liability to e-commerce platforms for notified services",
+      "source": "MediaNama",
+      "url": "https://www.medianama.com/2026/12/223-gst-bill-tax-liability-ecommerce-notified-services/",
+      "summary": "Under the new GST Bill, e-commerce operators must pay GST on notified intra-State services supplied through their platforms, where the platform connec"
+    },
+    {
+      "rank": 14,
+      "title": "From Riemann Hypothesis to Disaster Prediction: 10 AI Breakthroughs That Defined 2026",
       "source": "Analytics India Mag",
-      "url": "https://analyticsindiamag.com/ai-news/cloudflare-blocks-385-bn-malicious-requests-across-131-countries-this-year",
-      "summary": "Cloudflare's sixth annual Impact Report highlights its efforts to expand access to AI development tools and accelerate the transition to post-quantum"
+      "url": "https://analyticsindiamag.com/ai-startups/from-riemann-hypothesis-to-disaster-prediction-10-ai-breakthroughs-that-defined-2026",
+      "summary": "Till now, the biggest bottleneck to using AI in high-stakes fields was hallucination, but multi-agent reasoning, especially the Lean programming langu"
+    },
+    {
+      "rank": 15,
+      "title": "Out, Back, Gone: The AI Leadership Shocks of 2026",
+      "source": "Analytics India Mag",
+      "url": "https://analyticsindiamag.com/global-tech/out-back-gone-the-ai-leadership-shocks-of-2026",
+      "summary": "From Jensen Huang’s resignation and second coming to the xAI founding team being hollowed out, 2026 proved to be a year of incredible Big Tech shakeup"
     }
   ]
 }
